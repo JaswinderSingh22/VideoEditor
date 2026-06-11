@@ -1,0 +1,53 @@
+:root {
+  --editor-bg: #12151c;
+  --editor-panel: #1a1d26;
+  --editor-surface: #22262f;
+  --editor-surface-hover: #2a2f3a;
+  --editor-track-bg: #161922;
+  --editor-border: #2e3340;
+  --editor-border-subtle: #252933;
+  --editor-text: #e8eaed;
+  --editor-text-muted: #8b919d;
+  --editor-accent: #3b82f6;
+  --editor-accent-hover: #2563eb;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--editor-text);
+  background: var(--editor-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+button {
+  font: inherit;
+}
